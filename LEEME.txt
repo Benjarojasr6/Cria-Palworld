@@ -1,0 +1,17 @@
+CRÍA PALWORLD · app instalable (PWA) para Palworld 1.0
+
+Para instalarla necesita estar en una dirección https (por ejemplo GitHub Pages, Netlify o Cloudflare Pages):
+1. Sube TODO el contenido de esta carpeta (no el .zip) al hosting.
+2. Abre la dirección en el móvil con Chrome.
+3. Menú ⋮ > «Instalar app» o «Añadir a la pantalla de inicio».
+Funciona sin conexión después de la primera carga. Tus datos se guardan en el propio dispositivo.
+
+Novedades de esta versión
+- Tema claro, oscuro o del sistema (Ajustes y botón de la cabecera).
+- Pantalla de inicio con tu ilustración (se puede apagar en Ajustes).
+- Paldex con filtros por elemento y aptitud de trabajo, y ficha por Pal (stats, aptitudes, pasivas).
+- Mi Palbox con ejemplares individuales: género y hasta 4 pasivas cada uno.
+- Ruta con «Pals de origen» y «Unión de pasivas».
+- Ficha de cada Pal con su habilidad de compañero (niveles 1 a 5).
+
+Créditos: matriz de cría de PalBreedPlanner; habilidades de compañero de OP.GG; iconos, nombres, estadísticas, aptitudes y pasivas de Palworld-Pal-Editor (KrisCris, GPLv3). Palworld es de Pocketpair, Inc.; app de fans no oficial.

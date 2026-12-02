@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0e1114">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cría Palworld">
+<meta name="description" content="Calculadora de cría, rutas, pasivas y Paldex para Palworld 1.0">
+<meta property="og:title" content="Cría Palworld">
+<meta property="og:description" content="Calculadora de cría, rutas, pasivas y Paldex para Palworld 1.0">
+<meta property="og:image" content="art/portada.webp">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Cría Palworld</title>
+<script>
+/* aplica el tema antes de pintar para evitar parpadeo */
+(function(){try{var s=JSON.parse(localStorage.getItem('palcria.v1')||'{}'),t=s.theme||'auto';
+if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);
+var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#0e1114':'#f4f3ee';}catch(e){}})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand"><img class="logo" src="icons/icon-192.png" alt=""><div><b>Cría Palworld</b><small>Versión 1.0 · app de fans</small></div></div>
+    <button class="ibtn" id="themebtn" aria-label="Cambiar tema"></button>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav id="nav" aria-label="Secciones">
+    <button data-tab="cria"><svg class="i" viewBox="0 0 24 24"><path d="M12 3c3.6 0 6 4.6 6 8.6C18 15.7 15.4 19 12 19s-6-3.3-6-7.4C6 7.6 8.4 3 12 3z"/><path d="M9.5 12.5c.6 1.4 1.4 2 2.5 2"/><path d="M5 21h14"/></svg><span>Cría</span></button>
+    <button data-tab="ruta"><svg class="i" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.3"/><circle cx="18" cy="6" r="2.3"/><path d="M8.3 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.7"/></svg><span>Ruta</span></button>
+    <button data-tab="hab"><svg class="i" viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Habilidades</span></button>
+    <button data-tab="mis"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg><span>Mis Pals</span></button>
+    <button data-tab="aj"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></svg><span>Ajustes</span></button>
+  </nav>
+</div>
+<div id="sheet" hidden></div>
+<div id="toast" hidden></div>
+<div id="splash" hidden role="button" tabindex="0" aria-label="Toca para comenzar"><img id="spimg" alt="Cría Palworld"><div class="tap">Toca para comenzar</div></div>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
